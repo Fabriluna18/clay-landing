@@ -1,18 +1,19 @@
-// Cada sección de la landing se va a agregar acá como componente,
-// paso por paso: Navbar, Hero, Features, Workspace, Testimonial,
-// Logos, CtaBanner y Footer.
+// Cada sección de la landing se agrega acá como componente, paso por paso:
+// Navbar ✔, Hero, Features, Workspace, Testimonial, Logos, CtaBanner y Footer.
+import Navbar from './components/Navbar.jsx'
 
 function App() {
   return (
-    <main className="container" style={{ paddingBlock: 48 }}>
-      <section className="clay-card" style={{ padding: 40 }}>
-        <h1>Clay — base lista ✔</h1>
-        <p style={{ margin: '12px 0 24px', color: 'var(--text-soft)' }}>
-          Paso 1 terminado. En el próximo paso armamos la Navbar.
-        </p>
-        <button className="btn-primary">Comenzar gratis</button>
-      </section>
-    </main>
+    <>
+      <Navbar />
+      <main className="container" style={{ paddingBlock: 32 }}>
+        <section className="clay-card" style={{ padding: 40, minHeight: 300 }}>
+          <p style={{ color: 'var(--text-soft)' }}>
+            Paso 2 terminado: Navbar. Próximo paso: el Hero.
+          </p>
+        </section>
+      </main>
+    </>
   )
 }
 
