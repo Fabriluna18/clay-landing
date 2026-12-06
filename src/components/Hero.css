@@ -1,0 +1,225 @@
+.hero-wrap {
+  padding-top: 24px;
+}
+
+.hero {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  align-items: center;
+  gap: 32px;
+  padding: 40px 48px;
+  overflow: hidden;
+}
+
+/* ---------- Texto ---------- */
+.hero-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  padding: 5px 16px 5px 5px;
+  border-radius: var(--radius-pill);
+  background: var(--surface);
+  box-shadow: var(--shadow-clay);
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.hero-badge-tag {
+  padding: 5px 14px;
+  border-radius: var(--radius-pill);
+  background: var(--lavender-light);
+  color: var(--lavender-dark);
+  font-weight: 700;
+  font-size: 0.78rem;
+}
+
+.hero-badge-arrow {
+  font-size: 1.2rem;
+  line-height: 1;
+}
+
+.hero h1 {
+  margin-top: 28px;
+  font-size: clamp(2.1rem, 4vw, 2.9rem);
+  font-weight: 800;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+}
+
+.hero-subtitle {
+  max-width: 340px;
+  margin-top: 20px;
+  font-size: 1.05rem;
+  color: var(--text-soft);
+}
+
+.hero-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 28px;
+  margin-top: 36px;
+}
+
+.hero-video {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+.hero-play {
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  padding-left: 2px;
+  border-radius: 50%;
+  background: var(--surface);
+  box-shadow: var(--shadow-clay);
+  color: var(--text);
+  transition: transform 0.15s ease;
+}
+
+.hero-video:hover .hero-play {
+  transform: scale(1.08);
+}
+
+/* ---------- Ilustración ---------- */
+.hero-art {
+  position: relative;
+  aspect-ratio: 1.1;
+  width: 100%;
+  max-width: 460px;
+  justify-self: end;
+}
+
+.art-backdrop {
+  position: absolute;
+  inset: 4% 0 6% 4%;
+  border-radius: 50%;
+  background: #eedfcf;
+  box-shadow:
+    inset 6px 8px 16px rgba(255, 255, 255, 0.7),
+    inset -10px -12px 24px rgba(170, 140, 115, 0.18);
+}
+
+.art-board {
+  position: absolute;
+  top: 8%;
+  left: 14%;
+  width: 62%;
+  aspect-ratio: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 11%;
+  padding: 0 9%;
+  border-radius: 34px;
+  background: #f6ecdf;
+  transform: rotate(6deg);
+  box-shadow:
+    16px 22px 36px rgba(150, 120, 95, 0.3),
+    inset 4px 4px 8px rgba(255, 255, 255, 0.9),
+    inset -6px -8px 14px rgba(170, 140, 115, 0.2);
+  animation: float 6s ease-in-out infinite;
+}
+
+.art-row {
+  display: flex;
+  align-items: center;
+  gap: 10%;
+}
+
+.art-check {
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  box-shadow:
+    3px 5px 8px rgba(120, 95, 75, 0.25),
+    inset 2px 3px 4px rgba(255, 255, 255, 0.5),
+    inset -2px -3px 5px rgba(0, 0, 0, 0.12);
+}
+
+.art-bar {
+  height: 16px;
+  border-radius: var(--radius-pill);
+  box-shadow:
+    2px 4px 6px rgba(120, 95, 75, 0.2),
+    inset 2px 2px 3px rgba(255, 255, 255, 0.5),
+    inset -2px -2px 3px rgba(0, 0, 0, 0.1);
+}
+
+.art-ball {
+  position: absolute;
+  border-radius: 50%;
+}
+
+.art-ball--small {
+  top: 2%;
+  right: 8%;
+  width: 13%;
+  aspect-ratio: 1;
+  background: radial-gradient(circle at 35% 30%, #fbeedd, #e6c9a6);
+  box-shadow: 6px 10px 16px rgba(150, 120, 95, 0.3);
+  animation: float 5s ease-in-out infinite reverse;
+}
+
+.art-ball--big {
+  right: -2%;
+  bottom: 4%;
+  width: 32%;
+  aspect-ratio: 1;
+  background: radial-gradient(circle at 35% 30%, #b8acef, #8576cc 75%);
+  box-shadow: 12px 18px 30px rgba(110, 90, 190, 0.35);
+  animation: float 7s ease-in-out infinite;
+}
+
+@keyframes float {
+  0%,
+  100% {
+    translate: 0 0;
+  }
+  50% {
+    translate: 0 -8px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .art-board,
+  .art-ball {
+    animation: none;
+  }
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 860px) {
+  .hero {
+    grid-template-columns: 1fr;
+    padding: 32px 28px;
+  }
+
+  .hero-art {
+    justify-self: center;
+    max-width: 380px;
+  }
+}
+
+@media (max-width: 480px) {
+  .art-check {
+    width: 34px;
+    height: 34px;
+  }
+
+  .art-bar {
+    height: 12px;
+  }
+
+  .art-board {
+    border-radius: 24px;
+  }
+}

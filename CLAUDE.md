@@ -6,7 +6,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 A frontend-only React 19 + Vite 8 (JavaScript, no TypeScript) recreation of the claymorphism ("clayformismo") mockup in `docs/clayformismo.png`. It's built **step by step, one section at a time**, at the user's request: finish one section, then stop for the user before starting the next.
 
-- **Git:** repo on branch `main`, with remote `origin` at https://github.com/Fabriluna18/clay-landing.git. Git is portable and not on PATH, so call it as `& "D:\Descargas\PortableGit\cmd\git.exe" ...`. GitHub CLI (`gh`) isn't installed. **Never commit or push unless the user explicitly asks.**
+- **Git:** remote `origin` is https://github.com/Fabriluna18/clay-landing.git. Work on and push to the **`develop`** branch; `main` is only updated when the user asks. Git is portable and not on PATH, so call it as `& "D:\Descargas\PortableGit\cmd\git.exe" ...`. GitHub CLI (`gh`) isn't installed. **Never commit or push unless the user explicitly asks.**
 
 ## Commands
 
