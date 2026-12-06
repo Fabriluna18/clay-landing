@@ -1,0 +1,12 @@
+.showcase {
+  display: grid;
+  grid-template-columns: 2.1fr 1fr;
+  gap: 22px;
+  padding-top: 24px;
+}
+
+@media (max-width: 960px) {
+  .showcase {
+    grid-template-columns: 1fr;
+  }
+}
