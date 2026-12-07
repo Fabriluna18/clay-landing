@@ -20,7 +20,8 @@ There's no test setup.
 ## Architecture
 
 - `src/styles/global.css` holds the design tokens as CSS variables (colors, radii, the layered clay `box-shadow`s) and the shared utilities `.container`, `.clay-card` and `.btn-primary`. Reuse them; don't hardcode new colors or shadows.
-- Each landing section goes in its own component under `src/components/` and is composed in `src/App.jsx`. Planned order: Navbar, Hero, Features, Workspace + Testimonial, Logos, CtaBanner, Footer.
+- Each landing section is its own component (with a matching `.css` file) under `src/components/`, composed in `src/App.jsx` in this order: Navbar, Hero, Features, Showcase (Workspace + Testimonial), Logos, CtaBanner, Footer. `Logo.jsx` is shared by the Navbar and the Footer.
+- All illustrations and icons are hand-made inline SVG or CSS shapes; there are no image assets. Colors inside SVG attributes are hex values, because `var()` isn't reliable there. Generate gradient IDs with `useId`, since components can render more than once.
 - The Nunito font is loaded from Google Fonts in `index.html`.
 
 ## Reference design: `docs/clayformismo.png`
