@@ -17,7 +17,7 @@ function Workspace() {
           {items.map((item) => (
             <li key={item}>
               <span className="mini-check" aria-hidden="true">
-                <svg viewBox="0 0 24 24" width="12" height="12">
+                <svg viewBox="0 0 24 24" width="0.75rem" height="0.75rem">
                   <path
                     d="M6 12.5l4 4 8-9"
                     fill="none"

@@ -9,7 +9,7 @@ const tasks = [
 
 function CheckIcon() {
   return (
-    <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
+    <svg viewBox="0 0 24 24" width="1.375rem" height="1.375rem" aria-hidden="true">
       <path
         d="M6 12.5l4 4 8-9"
         fill="none"
@@ -49,7 +49,7 @@ function Hero() {
             </a>
             <a href="#" className="hero-video">
               <span className="hero-play" aria-hidden="true">
-                <svg viewBox="0 0 24 24" width="14" height="14">
+                <svg viewBox="0 0 24 24" width="0.875rem" height="0.875rem">
                   <path d="M7 4.5v15l12-7.5z" fill="currentColor" />
                 </svg>
               </span>

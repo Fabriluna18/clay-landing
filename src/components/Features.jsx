@@ -76,7 +76,7 @@ function Features() {
       {features.map((f) => (
         <article className="feature clay-card" key={f.icon}>
           <span className="feature-icon" style={{ background: f.color }}>
-            <svg viewBox="0 0 24 24" width="28" height="28" fill="#fff" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="1.75rem" height="1.75rem" fill="#fff" aria-hidden="true">
               {icons[f.icon]}
             </svg>
           </span>

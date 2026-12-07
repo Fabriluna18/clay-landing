@@ -1,16 +1,18 @@
 // Logo de Clay: una "C" gruesa de arcilla con degradé lavanda + el texto.
-// Se reutiliza en la Navbar y en el Footer (size cambia el tamaño).
+// Se reutiliza en la Navbar y en el Footer (size = tamaño en px a escala base;
+// se pasa a rem para que crezca con el resto en pantallas grandes).
 import { useId } from 'react'
 import './Logo.css'
 
 function Logo({ size = 36 }) {
   const gradId = useId()
+  const rem = `${size / 16}rem`
 
   return (
-    <a href="#" className="logo" style={{ fontSize: size * 0.85 }}>
+    <a href="#" className="logo" style={{ fontSize: `${(size * 0.85) / 16}rem` }}>
       <svg
-        width={size}
-        height={size}
+        width={rem}
+        height={rem}
         viewBox="0 0 40 40"
         aria-hidden="true"
         className="logo-mark"

@@ -67,7 +67,7 @@ function Footer() {
           {socials.map((s) => (
             <li key={s.name}>
               <a href="#" aria-label={s.name}>
-                <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="1.25rem" height="1.25rem" fill="currentColor" aria-hidden="true">
                   {s.icon}
                 </svg>
               </a>

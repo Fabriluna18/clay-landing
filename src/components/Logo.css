@@ -1,12 +1,12 @@
 .logo {
   display: inline-flex;
   align-items: center;
-  gap: 10px;
+  gap: 0.625rem;
   font-weight: 800;
   color: var(--text);
   letter-spacing: -0.02em;
 }
 
 .logo-mark {
-  filter: drop-shadow(2px 4px 4px rgba(127, 111, 208, 0.35));
+  filter: drop-shadow(0.125rem 0.25rem 0.25rem rgba(127, 111, 208, 0.35));
 }

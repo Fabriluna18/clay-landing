@@ -69,7 +69,7 @@ function Logos() {
         <ul>
           {brands.map((brand) => (
             <li key={brand.name}>
-              <svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="1.75rem" height="1.75rem" fill="currentColor" aria-hidden="true">
                 {brand.icon}
               </svg>
               {brand.name}

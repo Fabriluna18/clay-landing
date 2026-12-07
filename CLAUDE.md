@@ -21,6 +21,7 @@ There's no test setup.
 
 - `src/styles/global.css` holds the design tokens as CSS variables (colors, radii, the layered clay `box-shadow`s) and the shared utilities `.container`, `.clay-card` and `.btn-primary`. Reuse them; don't hardcode new colors or shadows.
 - Each landing section is its own component (with a matching `.css` file) under `src/components/`, composed in `src/App.jsx` in this order: Navbar, Hero, Features, Showcase (Workspace + Testimonial), Logos, CtaBanner, Footer. `Logo.jsx` is shared by the Navbar and the Footer.
+- Sizes are in `rem`, never `px`, except in media query breakpoints. `global.css` raises the root font size slightly (106.25%) at 1440px, so the whole layout scales up a little on large desktop screens. The user found larger scaling too much. Inline SVG `width`/`height` are rem strings too.
 - All illustrations and icons are hand-made inline SVG or CSS shapes; there are no image assets. Colors inside SVG attributes are hex values, because `var()` isn't reliable there. Generate gradient IDs with `useId`, since components can render more than once.
 - The Nunito font is loaded from Google Fonts in `index.html`.
 

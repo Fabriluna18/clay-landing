@@ -1,9 +1,9 @@
 .logos-wrap {
-  padding-top: 24px;
+  padding-top: 1.5rem;
 }
 
 .logos {
-  padding: 22px 40px 28px;
+  padding: 1.375rem 2.5rem 1.75rem;
   text-align: center;
 }
 
@@ -16,26 +16,26 @@
   display: flex;
   flex-wrap: wrap;
   justify-content: space-between;
-  gap: 20px 32px;
-  margin-top: 18px;
+  gap: 1.25rem 2rem;
+  margin-top: 1.125rem;
   list-style: none;
 }
 
 .logos li {
   display: flex;
   align-items: center;
-  gap: 10px;
+  gap: 0.625rem;
   font-size: 1.35rem;
   font-weight: 800;
   letter-spacing: -0.01em;
   color: #a89d95;
   /* Efecto "grabado" sobre la arcilla */
-  text-shadow: 1px 1px 0 rgba(255, 255, 255, 0.8);
+  text-shadow: 0.0625rem 0.0625rem 0 rgba(255, 255, 255, 0.8);
   transition: color 0.2s ease;
 }
 
 .logos li svg {
-  filter: drop-shadow(1px 1px 0 rgba(255, 255, 255, 0.8));
+  filter: drop-shadow(0.0625rem 0.0625rem 0 rgba(255, 255, 255, 0.8));
 }
 
 .logos li:hover {
