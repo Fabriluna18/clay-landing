@@ -1,0 +1,49 @@
+.logos-wrap {
+  padding-top: 24px;
+}
+
+.logos {
+  padding: 22px 40px 28px;
+  text-align: center;
+}
+
+.logos p {
+  font-size: 0.92rem;
+  font-weight: 600;
+}
+
+.logos ul {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 20px 32px;
+  margin-top: 18px;
+  list-style: none;
+}
+
+.logos li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 1.35rem;
+  font-weight: 800;
+  letter-spacing: -0.01em;
+  color: #a89d95;
+  /* Efecto "grabado" sobre la arcilla */
+  text-shadow: 1px 1px 0 rgba(255, 255, 255, 0.8);
+  transition: color 0.2s ease;
+}
+
+.logos li svg {
+  filter: drop-shadow(1px 1px 0 rgba(255, 255, 255, 0.8));
+}
+
+.logos li:hover {
+  color: var(--lavender-dark);
+}
+
+@media (max-width: 860px) {
+  .logos ul {
+    justify-content: center;
+  }
+}
